@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap');
+:root { --bg:#f3f6f5; --ink:#10241f; --brand:#0b6e5a; --card:#fff; --line:#cfdcd8; color-scheme: light dark; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0e1a17; --ink:#e7f1ee; --brand:#22856f; --card:#152621; --line:#2b433c; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 'Bricolage Grotesque', system-ui, sans-serif; }
+main { max-width:38rem; margin:auto; padding:1.5rem 1rem; }
+h1 { font-size:2.5rem; line-height:1.1; }
+header { display:flex; justify-content:space-between; align-items:center; }
+form { display:grid; gap:.75rem; margin-bottom:1.5rem; }
+header form { margin:0; }
+label { display:grid; gap:.3rem; }
+input, textarea { font:inherit; padding:.7rem; border:1px solid var(--line); border-radius:6px; background:var(--card); color:inherit; }
+button { font:inherit; font-weight:700; padding:.7rem 1.2rem; border:0; border-radius:99px; background:var(--brand); color:#fff; cursor:pointer; }
+.quiet { background:none; color:var(--ink); border:1px solid var(--line); }
+article { background:var(--card); border-left:4px solid var(--brand); padding:1rem; margin-bottom:.75rem; overflow-wrap:anywhere; }
+article p { white-space:pre-wrap; margin:.4rem 0 0; }
+time { opacity:.7; font-size:.85rem; }
+[role=alert] { border:1px solid #c0392b; padding:.7rem; border-radius:6px; }
